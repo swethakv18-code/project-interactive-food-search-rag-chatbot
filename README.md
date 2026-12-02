@@ -1,8 +1,8 @@
-#Interactive Food Search and RAG Chatbot
-#Project Overview
+# Interactive Food Search and RAG Chatbot
+## Project Overview
 This project demonstrates the implementation of a Retrieval-Augmented Generation (RAG) system using vector databases to perform intelligent food searches and answer user queries. The project explores different search techniques, filtering methods, and chatbot capabilities using a food dataset.
 
-#Features
+## Features
 Interactive food search
 Advanced search functionality
 Calorie-based filtering
@@ -10,7 +10,7 @@ Result limiting and ranking
 Retrieval-Augmented Generation (RAG) chatbot
 Comparison of different search systems
 Modular and reusable code structure
-#Project Structure
+## Project Structure
 project-interactive-food-search-rag-chatbot/
 │
 ├── advanced_search.py
@@ -21,7 +21,7 @@ project-interactive-food-search-rag-chatbot/
 ├── result_limiter.py
 ├── shared_functions.py
 └── system_comparison.py
-#Files Description
+## Files Description
 advanced_search.py
 Implements advanced search capabilities for retrieving relevant food items based on user queries.
 
@@ -46,7 +46,7 @@ Compares the performance and output of different search approaches.
 FoodDataSet.json
 Dataset containing food-related information used by the application.
 
-#Technologies Used
+## Technologies Used
 Python
 Vector Databases
 Retrieval-Augmented Generation (RAG)
@@ -55,7 +55,7 @@ Semantic Search
 Embeddings
 ChromaDB
 
-#Learning Outcomes
+## Learning Outcomes
 Through this project, I gained practical experience in:
 
 Vector database creation and management
@@ -74,7 +74,6 @@ pip install chromadb sentence-transformers
 Run the desired module:
 python interactive_search.py
 or
-
 python enhanced_rag_chatbot.py
 Future Enhancements
 Web-based user interface
@@ -82,8 +81,9 @@ Integration with Large Language Models (LLMs)
 Enhanced recommendation system
 Multi-dataset support
 Real-time food information retrieval
-Author
-Swetha K V
+
+## Author
+## Swetha K V
 
 Aspiring AI/ML Engineer | Data Science Enthusiast
 
